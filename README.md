@@ -1,4 +1,20 @@
 # golens-relay
+> [!WARNING]
+> **This project has moved.** golens-relay was renamed **echo** and now lives at [daedalus-garage/echo](https://github.com/daedalus-garage/echo) (cutover 2026-12-21). This repository is kept for historical reference; new issues, PRs, and releases belong to the new repo. Everything created before the cutover — pidfiles, daemon logs, and release binaries — uses the old names in the table below; everything after uses the new ones.
+>
+> Install the current binary from the new module path:
+>
+> ```sh
+> go install github.com/daedalus-garage/echo/cmd/relay@latest
+> ```
+>
+> | Old name | New name |
+> | --- | --- |
+> | `github.com/GoLens-Project/golens-relay` (module and repo) | `github.com/daedalus-garage/echo` |
+> | `relay` (the CLI binary) | `relay` (unchanged — only the module and repo carry the `echo` name) |
+>
+> Current usage docs: [the new README](https://github.com/daedalus-garage/echo#readme) and its [DESIGN.md](https://github.com/daedalus-garage/echo/blob/master/DESIGN.md).
+
 
 [![tests](https://img.shields.io/github/actions/workflow/status/GoLens-Project/golens-relay/ci.yml?branch=master&label=tests)](https://github.com/GoLens-Project/golens-relay/actions/workflows/ci.yml)
 [![coverage](https://img.shields.io/codecov/c/github/GoLens-Project/golens-relay)](https://codecov.io/gh/GoLens-Project/golens-relay)
